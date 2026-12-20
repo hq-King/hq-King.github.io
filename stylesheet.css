@@ -712,6 +712,10 @@ span.highlight,
   font-size: 14px !important;
 }
 
+.experience-program {
+  color: #8b1e24;
+}
+
 .section-block li {
   margin-bottom: 8px;
 }
