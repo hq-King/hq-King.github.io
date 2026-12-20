@@ -697,10 +697,9 @@ span.highlight,
   background: #ffffff;
 }
 
-.university-logo.university-logo-arc {
-  width: min(42%, 390px) !important;
-  height: auto;
-  max-height: none;
+.university-logo.experience-logo {
+  height: 104px;
+  flex-shrink: 0;
 }
 
 .university-name {
@@ -827,11 +826,6 @@ span.highlight,
     width: 100% !important;
     max-width: 280px;
     margin: 0 0 12px !important;
-  }
-
-  .university-logo.university-logo-arc {
-    width: min(100%, 360px) !important;
-    max-width: none;
   }
 
   .hobbies-section .gallery-container {
