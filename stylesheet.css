@@ -697,6 +697,10 @@ span.highlight,
   background: #ffffff;
 }
 
+.university-logo.university-logo-arc {
+  width: min(42%, 390px) !important;
+}
+
 .university-name {
   font-size: 16px !important;
 }
@@ -821,6 +825,11 @@ span.highlight,
     width: 100% !important;
     max-width: 280px;
     margin: 0 0 12px !important;
+  }
+
+  .university-logo.university-logo-arc {
+    width: min(100%, 360px) !important;
+    max-width: none;
   }
 
   .hobbies-section .gallery-container {
