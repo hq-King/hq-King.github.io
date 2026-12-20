@@ -442,11 +442,12 @@ p {
 }
 
 .internship-strip {
+  --badge-gap: 26px;
   display: flex;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 26px;
+  gap: var(--badge-gap);
   margin: 4px auto 24px;
   padding: 2px 0;
   max-width: 940px;
@@ -456,7 +457,7 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 205px;
+  width: calc((100% - 4 * var(--badge-gap)) / 5);
   height: 86px;
   padding: 0;
   transition: transform 0.16s ease, opacity 0.16s ease;
@@ -785,8 +786,8 @@ span.highlight,
   }
 
   .internship-strip {
+    --badge-gap: 14px;
     margin-bottom: 20px;
-    gap: 14px;
   }
 
   .internship-badge {
