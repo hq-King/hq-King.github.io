@@ -699,6 +699,8 @@ span.highlight,
 
 .university-logo.university-logo-arc {
   width: min(42%, 390px) !important;
+  height: auto;
+  max-height: none;
 }
 
 .university-name {
